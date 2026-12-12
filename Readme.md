@@ -193,7 +193,7 @@ A product-level decision-support dashboard presenting:
 
 ![Business Recommendations](screenshots/Business_Recommendations.png)
 
-## Excel-Based Business Analysis (In Progress)
+## Excel-Based Business Analysis
 
 The Excel component will complement the existing analysis through:
 
@@ -203,7 +203,6 @@ The Excel component will complement the existing analysis through:
 - Conditional Formatting
 - Sales and Profitability Reporting
 
-The Excel workbook will be added upon completion.
 
 ## Business Recommendations
 
